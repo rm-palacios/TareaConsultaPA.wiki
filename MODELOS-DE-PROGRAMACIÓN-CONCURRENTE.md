@@ -26,7 +26,7 @@ que manejar errores.
 
 Para implementar _**ACTOR MODEL**_ , tenemos la herramienta Akka.
 
-## Akka y Modelo de Actores
+## Akka y Actor Model
 - Akka es un conjunto de herramientas para construir sistemas concurrentes y distribuidos, en el cual los actores
   de Akka usan hilos de Java internamente. 
 - Los actores de Akka en Java deben extender la clase _**Untyped**_ e implementar el 
