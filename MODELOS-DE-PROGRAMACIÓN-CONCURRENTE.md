@@ -2,14 +2,16 @@
 
 # 1. Actor Model
 El modelo de actores facilita el diseño de sistemas basados en concurrencia. Se fundamenta en pequeñas entidades 
-denominadas actores que se envían mensajes _(datos primordiales que no tienen la posibilidad de modificarse 
-luego de haber sido creados, son inmutables.)_ y se comportan de una forma definida frente a la recepción 
+denominadas actores que se envían mensajes y se comportan de una forma definida frente a la recepción 
 de cada uno. 
 
 La construcción de actores sirve para encargar labores, lo que es eficaz para aliviar responsabilidades y diseñar 
 un óptimo modelo de actores, intentando que cada uno tenga el menor número de competencias viable, de tal forma 
 que quede claro qué mensajes debería procesar cada actor, cómo tienen que reaccionar a los mismos y cómo tienen 
 que manejar errores. 
+
+> MENSAJES: Son datos primordiales que no tienen la posibilidad de modificarse 
+> luego de haber sido creados, son inmutables.
 
 ## Características
 - Toda la computación es efectuada dentro del actor
